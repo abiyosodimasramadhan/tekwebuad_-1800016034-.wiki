@@ -6,3 +6,7 @@
 
 5.Buat juga langkah-langkah pengerjaan dan tulis pada halaman WIKI dengan judul halaman: "Instalasi Angular"
 
+1. Membuka windows R
+![17](https://user-images.githubusercontent.com/62317755/77323475-e7f63780-6d47-11ea-89a3-ef73c98e83f2.JPG)
+
+
