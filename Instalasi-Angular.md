@@ -23,4 +23,12 @@
 
 ![20](https://user-images.githubusercontent.com/62317755/77324598-9484e900-6d49-11ea-9aae-2b25e890ca88.JPG)
 
+5. kemudian setelah foldernya sudah kita buat maka hasilnya akan seperti ini.
+
+![21](https://user-images.githubusercontent.com/62317755/77324862-f6dde980-6d49-11ea-835e-a017175a878d.JPG)
+
+6. Setelah semuanya selesai semua, selanjutnya kita membuka Google dengan menulis http://localhost:4200/ maka tampilannya akan seperti di bawah ini.
+
+
+![22](https://user-images.githubusercontent.com/62317755/77325663-440e8b00-6d4b-11ea-9b40-1984f9da2ea9.JPG)
 
