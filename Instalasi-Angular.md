@@ -6,8 +6,21 @@
 
 5.Buat juga langkah-langkah pengerjaan dan tulis pada halaman WIKI dengan judul halaman: "Instalasi Angular"
 
-1. Membuka windows R 
+1. Membuka windows R dan pilih CMD selanjutnya pilih OK
 
 ![17](https://user-images.githubusercontent.com/62317755/77323475-e7f63780-6d47-11ea-89a3-ef73c98e83f2.JPG)
+
+2. Apa bila kita sudah mendwonload Angular CLI maka tampilannya akan seperti pada terminal di bawah ini 
+
+![18](https://user-images.githubusercontent.com/62317755/77323730-48857480-6d48-11ea-8c3a-5f41d4b822e5.JPG)
+
+3. Selanjutnya kita Cek veri Angularnya.
+
+
+![19](https://user-images.githubusercontent.com/62317755/77324382-3b1cba00-6d49-11ea-9dcd-988df20bd9b1.JPG)
+
+4. Selanjutnya kita membuat New folder dengan nana Tekweb1800016034
+
+![20](https://user-images.githubusercontent.com/62317755/77324598-9484e900-6d49-11ea-9aae-2b25e890ca88.JPG)
 
 
