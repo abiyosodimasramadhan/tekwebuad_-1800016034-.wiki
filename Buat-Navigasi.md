@@ -12,5 +12,10 @@ lalu membuat new file dengan nana teacher
 ![30](https://user-images.githubusercontent.com/62317755/77937338-691c7400-72de-11ea-837b-5f01e34425db.JPG)
 
 Membuka localproject pada komputer dengan file tekweb1800016034 > src > app
+Kemudian akan muncul file yang telah kita buat tadi.
+
+- home
+- student
+- teacher
 
 ![31](https://user-images.githubusercontent.com/62317755/77937668-db8d5400-72de-11ea-8870-eebbcaa431f5.JPG)
