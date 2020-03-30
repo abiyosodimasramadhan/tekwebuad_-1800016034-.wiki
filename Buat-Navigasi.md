@@ -11,4 +11,6 @@ lalu membuat new file dengan nana teacher
 
 ![30](https://user-images.githubusercontent.com/62317755/77937338-691c7400-72de-11ea-837b-5f01e34425db.JPG)
 
-Membuat localproject pada komputer dengan file tekweb1800016034 > src > app
+Membuka localproject pada komputer dengan file tekweb1800016034 > src > app
+
+![31](https://user-images.githubusercontent.com/62317755/77937668-db8d5400-72de-11ea-8870-eebbcaa431f5.JPG)
