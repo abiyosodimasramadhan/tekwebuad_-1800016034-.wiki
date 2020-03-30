@@ -6,3 +6,9 @@ Tugas
 Klik windows , R dan pilih CMD selanjutnya pilih OK Untuk membuka Terminal pada windows
 
 ![17](https://user-images.githubusercontent.com/62317755/77936575-476ebd00-72dd-11ea-9418-69ff2075c9ad.JPG)
+
+lalu membuat new file dengan nana tcaher
+
+![30](https://user-images.githubusercontent.com/62317755/77937338-691c7400-72de-11ea-837b-5f01e34425db.JPG)
+
+Membuat localproject pada komputer dengan file tekweb1800016034 > src > app
