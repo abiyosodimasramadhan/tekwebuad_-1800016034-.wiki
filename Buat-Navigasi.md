@@ -19,3 +19,14 @@ Kemudian akan muncul file yang telah kita buat tadi.
 - teacher
 
 ![31](https://user-images.githubusercontent.com/62317755/77937668-db8d5400-72de-11ea-8870-eebbcaa431f5.JPG)
+
+Menulis HTML pada app.componen.html
+
+![32](https://user-images.githubusercontent.com/62317755/77938417-e85e7780-72df-11ea-9fc9-d8847ec10256.JPG)
+
+Hasil
+
+
+![33](https://user-images.githubusercontent.com/62317755/77938719-573bd080-72e0-11ea-8785-8b5201d1be37.JPG)
+
+
